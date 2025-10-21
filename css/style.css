@@ -1,0 +1,62 @@
+.bg-red {
+    background-color: #af3331;
+    /* สีแดงหม่น */
+}
+
+.bg-cream {
+    background-color: #c8bdb4;
+    /* สีแดงครีมรูปภาพ */
+}
+
+.bg-white {
+    background-color: #ffffff;
+    /* สีแดงครีมรูปภาพ */
+}
+
+/* ข้อความด้านขวา */
+section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+section h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #af824e;
+}
+
+p {
+    font-size: 21px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-indent: 2em;
+    /* หรือปรับเป็น 20px ตามความเหมาะสม */
+    margin-bottom: 1.5em;
+
+
+}
+
+
+h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #af3331;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    section {
+        text-align: center;
+    }
+
+    section img {
+        margin-bottom: 30px;
+    }
+}
+
+.bold-text {
+    font-weight: bold;
+}
